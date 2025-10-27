@@ -8,8 +8,20 @@ dependencies = [
     "numpy>=2.3.4",
     "pandas>=2.3.3",
     "python-dotenv>=1.1.1",
+    "torch>=2.9.0",
+    "torchvision>=0.24.0",
     "tqdm>=4.67.1",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.0.1",
 ]
 
 [tool.ruff]
 line-length = 120
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true
